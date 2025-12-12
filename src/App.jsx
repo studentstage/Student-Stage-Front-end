@@ -1,15 +1,11 @@
+import React from "react";
 import { BrowserRouter } from "react-router-dom";
-import { AuthProvider } from "./context/AuthContext";
-import AppRoutes from "./routes";
+import AppRoutes from "./routes"; // Imports index.js by default
 
 function App() {
   return (
     <BrowserRouter>
-      <AuthProvider>
-        <div className="App">
-          <AppRoutes />
-        </div>
-      </AuthProvider>
+      <AppRoutes />
     </BrowserRouter>
   );
 }

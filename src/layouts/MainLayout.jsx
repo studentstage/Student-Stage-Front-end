@@ -1,13 +1,11 @@
-import React from "react";
-import Navbar from "../Components/common/Navbar";
-import Footer from "../Components/common/Footer";
+import React from 'react';
 
+// For now, let's simplify this to see if it's the problem.
+// We will add the Navbar and Footer back later.
 const MainLayout = ({ children }) => {
   return (
     <>
-      <Navbar />
-      <main className="flex-grow-1">{children}</main>
-      <Footer />
+      {children}
     </>
   );
 };
